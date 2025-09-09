@@ -1,0 +1,11 @@
+public class Example1 {
+    public static void main(String[] args) {
+    //creating mazda 3
+    Car mazda3 = new Car(); 
+    mazda3.color="black"; 
+    mazda3.enginesize=4.3;
+    mazda3.gear = "mechanic";
+    mazda3.moveForward();
+    }
+    
+}
